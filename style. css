@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --background: #000430
+    --secondarybackground: #171c48;
+    --text: #fff;
+    --purple: #828dff;
+--teal: #24feee;
+
+}
+body {
+    background-color: var (--background );
+    color: var(--text );
+
+}
+.container {
+    display: flex;
+    flex-direction: coloumn;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+
+}
+.statscontainer{
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid var(--purple);
+    display: flex;
+
+
+}
